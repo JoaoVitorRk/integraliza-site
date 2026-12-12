@@ -1,9 +1,9 @@
 {
- "atualizado": "10/12/2026 23:18",
+ "atualizado": "11/12/2026 23:08",
  "financeiro": {
   "selic": {
    "atual": {
-    "data": "10/12/2026",
+    "data": "11/12/2026",
     "valor": 13.75
    },
    "historico": [
@@ -100,7 +100,7 @@
      "valor": 13.75
     },
     {
-     "data": "10/12/2026",
+     "data": "11/12/2026",
      "valor": 13.75
     }
    ]
@@ -350,6 +350,10 @@
     {
      "data": "10/12/2026",
      "valor": 5.7344
+    },
+    {
+     "data": "11/12/2026",
+     "valor": 5.7407
     }
    ]
   },
@@ -446,6 +450,10 @@
     {
      "data": "01/10/2026",
      "valor": 4.63
+    },
+    {
+     "data": "01/11/2026",
+     "valor": 4.82
     }
    ]
   }
@@ -455,73 +463,73 @@
    "produto": "Soja",
    "praca": "Paraná",
    "unidade": "R$/saca 60 kg",
-   "data": "out/2026",
-   "valor": 135.53,
-   "var_mes": -1.63,
-   "var_ano": 13.56
+   "data": "nov/2026",
+   "valor": 138.65,
+   "var_mes": 2.3,
+   "var_ano": 13.75
   },
   {
    "produto": "Milho",
    "praca": "Paraná",
    "unidade": "R$/saca 60 kg",
-   "data": "out/2026",
-   "valor": 52.88,
-   "var_mes": -9.16,
-   "var_ano": 0.87
+   "data": "nov/2026",
+   "valor": 53.37,
+   "var_mes": 0.94,
+   "var_ano": -0.12
   },
   {
    "produto": "Feijão-preto",
    "praca": "Paraná",
    "unidade": "R$/saca 60 kg",
-   "data": "out/2026",
-   "valor": 229.45,
-   "var_mes": 12.81,
-   "var_ano": 74.25
+   "data": "nov/2026",
+   "valor": 260.55,
+   "var_mes": 13.56,
+   "var_ano": 120.85
   },
   {
    "produto": "Feijão de cor",
    "praca": "Paraná",
    "unidade": "R$/saca 60 kg",
-   "data": "out/2026",
-   "valor": 302.07,
-   "var_mes": 5.32,
-   "var_ano": 57.04
+   "data": "nov/2026",
+   "valor": 303.14,
+   "var_mes": 0.35,
+   "var_ano": 58.8
   },
   {
    "produto": "Trigo",
    "praca": "Paraná",
    "unidade": "R$/saca 60 kg",
-   "data": "out/2026",
-   "valor": 79.38,
-   "var_mes": 1.16,
-   "var_ano": 22.45
+   "data": "nov/2026",
+   "valor": 79.92,
+   "var_mes": 0.68,
+   "var_ano": 25.03
   },
   {
    "produto": "Leite",
    "praca": "Paraná",
    "unidade": "R$/litro",
-   "data": "out/2026",
-   "valor": 2.82,
-   "var_mes": -0.39,
-   "var_ano": 12.18
+   "data": "nov/2026",
+   "valor": 2.77,
+   "var_mes": -1.76,
+   "var_ano": 16.91
   },
   {
    "produto": "Suínos",
    "praca": "Paraná",
    "unidade": "R$/kg",
-   "data": "out/2026",
-   "valor": 5.53,
-   "var_mes": 6.98,
-   "var_ano": -23.4
+   "data": "nov/2026",
+   "valor": 5.24,
+   "var_mes": -5.26,
+   "var_ano": -26.58
   },
   {
    "produto": "Boi gordo",
    "praca": "Paraná",
    "unidade": "R$/arroba",
-   "data": "out/2026",
-   "valor": 373.06,
-   "var_mes": 5.47,
-   "var_ano": 20.19
+   "data": "nov/2026",
+   "valor": 391.2,
+   "var_mes": 4.86,
+   "var_ano": 22.09
   }
  ],
  "fontes": {
