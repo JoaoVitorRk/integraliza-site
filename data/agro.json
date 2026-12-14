@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 21:52",
+ "atualizado": "13/12/2026 21:29",
  "financeiro": {
   "selic": {
    "atual": {
@@ -107,10 +107,6 @@
   },
   "dolar": {
    "historico": [
-    {
-     "data": "14/09/2026",
-     "valor": 5.1696
-    },
     {
      "data": "15/09/2026",
      "valor": 5.149
